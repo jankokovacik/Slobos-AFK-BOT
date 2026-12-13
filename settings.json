@@ -1,14 +1,14 @@
 {
-  "name": "AFK Bot",
+  "name": "AFKBOT",
   "bot-account": {
     "username": "Technoblade",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "slobos13.aternos.me",
-    "port": 29195,
-    "version": "1.21.1"
+    "ip": "DupyhoRisa.aternos.me:63018",
+    "port": 63018,
+    "version": "1.21.3"
   },
   "position": {
     "enabled": true,
