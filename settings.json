@@ -3,10 +3,10 @@
   "bot-account": {
     "username": "Technoblade",
     "password": "",
-    "type": "online"
+    "type": "offline"
   },
   "server": {
-    "ip": "DupyhoRisa.aternos.me:63018",
+    "ip": "DupyhoRisa.aternos.me",
     "port": 63018,
     "version": "1.21.3"
   },
@@ -18,7 +18,7 @@
   },
   "utils": {
     "auto-auth": {
-      "enabled": true,
+      "enabled": false,
       "password": "Slobos"
     },
     "anti-afk": {
